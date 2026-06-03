@@ -37,7 +37,7 @@ export default function OverviewPage() {
   const primaryColors = colorScales[0].colors.slice(4, 8);
 
   return (
-    <div className="p-8 max-w-6xl mx-auto space-y-12">
+    <div className="app-container space-y-12">
       {/* Hero */}
       <motion.section variants={stagger} initial="initial" animate="animate" className="space-y-6">
         <motion.div variants={fadeUp} className="space-y-4">

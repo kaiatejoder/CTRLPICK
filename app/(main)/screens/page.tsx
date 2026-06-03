@@ -97,7 +97,7 @@ export default function ScreensPage() {
   );
 
   return (
-    <div className="p-8 max-w-6xl mx-auto space-y-6">
+    <div className="app-container space-y-6">
       <div>
         <h1 className="text-4xl font-bold mb-2" style={{ fontFamily: "Syne, sans-serif", fontWeight: 800, letterSpacing: "-0.02em", color: "var(--text-primary)" }}>
           Screens
