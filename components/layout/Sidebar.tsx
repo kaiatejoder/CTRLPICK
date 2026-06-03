@@ -51,7 +51,7 @@ export default function Sidebar() {
       <div className="flex items-center gap-3 px-4 h-14 flex-shrink-0" style={{ borderBottom: "1px solid var(--border)" }}>
         <motion.div
           className="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0"
-          style={{ background: "linear-gradient(135deg, #6366F1, #8B5CF6)" }}
+          style={{ background: "var(--gradient-accent)" }}
           whileHover={{ scale: 1.05 }}
         >
           <Zap size={14} className="text-white" />
@@ -208,7 +208,7 @@ export default function Sidebar() {
             onMouseLeave={(e) => { e.currentTarget.style.background = "transparent"; }}
           >
             <div className="w-7 h-7 rounded-full flex items-center justify-center text-xs font-semibold flex-shrink-0"
-              style={{ background: "linear-gradient(135deg, #6366F1, #8B5CF6)", color: "white", fontFamily: "Syne, sans-serif" }}
+              style={{ background: "var(--gradient-accent)", color: "var(--text-primary)", fontFamily: "Syne, sans-serif" }}
             >
               CT
             </div>
@@ -221,7 +221,7 @@ export default function Sidebar() {
         ) : (
           <div className="flex justify-center">
             <div className="w-7 h-7 rounded-full flex items-center justify-center text-xs font-semibold cursor-pointer"
-              style={{ background: "linear-gradient(135deg, #6366F1, #8B5CF6)", color: "white" }}
+              style={{ background: "var(--gradient-accent)", color: "var(--text-primary)" }}
             >
               CT
             </div>

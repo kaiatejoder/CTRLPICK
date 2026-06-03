@@ -16,13 +16,13 @@ const BREADCRUMB_MAP: Record<string, string[]> = {
 };
 
 const STATUS_COLORS: Record<string, string> = {
-  "In Progress": "#F59E0B",
-  "Live": "#10B981",
-  "Review": "#6366F1",
+  "In Progress": "var(--status-inprogress)",
+  "Live": "var(--status-live)",
+  "Review": "var(--status-review)",
 };
 
 const COLLABORATORS = [
-  { initials: "CT", color: "#EF4444" },
+  { initials: "CT", color: "var(--color-danger)" },
 ];
 
 export default function Header() {
@@ -35,7 +35,7 @@ export default function Header() {
     <header
       className="flex items-center justify-between px-5 h-14 flex-shrink-0 z-10"
       style={{
-        background: "rgba(13,13,26,0.8)",
+        background: "var(--bg-overlay)",
         borderBottom: "1px solid var(--border)",
         backdropFilter: "blur(12px)",
       }}
@@ -147,8 +147,8 @@ export default function Header() {
           whileTap={{ scale: 0.98 }}
           className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold"
           style={{
-            background: "linear-gradient(135deg, #6366F1, #8B5CF6)",
-            color: "white",
+            background: "var(--gradient-accent)",
+            color: "var(--text-primary)",
           }}
         >
           <Download size={12} />
