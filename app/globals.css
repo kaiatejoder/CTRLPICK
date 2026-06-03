@@ -191,6 +191,45 @@
     --gradient-card-4: linear-gradient(135deg, var(--color-brand-dark-deep) 0%, var(--color-brand-secondary) 100%);
     --gradient-card-5: linear-gradient(135deg, var(--color-brand-primary-dark) 0%, var(--color-brand-primary) 100%);
     --gradient-avatar: linear-gradient(135deg, var(--color-brand-dark), var(--color-brand-secondary));
+    /* Accent gradient used across UI */
+    --accent-start: #6366F1;
+    --accent-end: #8B5CF6;
+    --gradient-accent: linear-gradient(135deg, var(--accent-start), var(--accent-end));
+
+    /* 90deg version of accent gradient */
+    --gradient-accent-90: linear-gradient(90deg, var(--accent-start), var(--accent-end));
+
+    /* Status background variants */
+    --status-inprogress-bg: rgba(245,158,11,0.12);
+    --status-live-bg: rgba(16,185,129,0.12);
+    --status-deprecated-bg: rgba(239,68,68,0.12);
+
+    /* Accent background / border variants */
+    --accent-bg: rgba(99,102,241,0.15);
+    --accent-border: rgba(99,102,241,0.2);
+    --accent-fg: #818CF8;
+
+    /* Status colors */
+    --status-inprogress: #F59E0B;
+    --status-live: #10B981;
+    --status-review: #6366F1;
+
+    /* Asset type colors (fg / bg / border) */
+    --type-logo-fg: #6366F1;
+    --type-logo-bg: rgba(99,102,241,0.07);
+    --type-logo-border: rgba(99,102,241,0.18);
+
+    --type-icon-fg: #10B981;
+    --type-icon-bg: rgba(16,185,129,0.07);
+    --type-icon-border: rgba(16,185,129,0.18);
+
+    --type-illustration-fg: #F59E0B;
+    --type-illustration-bg: rgba(245,158,11,0.07);
+    --type-illustration-border: rgba(245,158,11,0.18);
+
+    --type-image-fg: #8B5CF6;
+    --type-image-bg: rgba(139,92,246,0.07);
+    --type-image-border: rgba(139,92,246,0.18);
     
     /* Dark Theme Override */
     --bg-base: var(--color-brand-darkest);
