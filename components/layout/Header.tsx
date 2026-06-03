@@ -22,10 +22,7 @@ const STATUS_COLORS: Record<string, string> = {
 };
 
 const COLLABORATORS = [
-  { initials: "SM", color: "#6366F1" },
-  { initials: "CT", color: "#8B5CF6" },
-  { initials: "AR", color: "#10B981" },
-  { initials: "MH", color: "#F59E0B" },
+  { initials: "CT", color: "#EF4444" },
 ];
 
 export default function Header() {
