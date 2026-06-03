@@ -141,7 +141,7 @@
     
     /* Layout */
     --navbar-height: 5rem;
-    --page-top-padding: 6rem;
+    --page-top-padding: 3rem;
     --sidebar-width: 15rem;
     --container-max: 78rem;
     
@@ -228,9 +228,9 @@ body {
   font-family: var(--font-sans);
   font-size: var(--text-md);
   line-height: var(--leading-normal);
-  overflow: hidden;
-  height: 100vh;
   -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  overflow: auto;
 }
 
 ::-webkit-scrollbar { 
